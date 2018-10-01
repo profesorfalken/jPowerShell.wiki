@@ -1,3 +1,3 @@
-# New features
+### New features
 
-# Fixed bugs
+### Fixed bugs
