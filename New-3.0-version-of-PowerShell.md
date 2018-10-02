@@ -17,4 +17,4 @@ If you want to know the result of the command you should use the new method _isL
 ### Fixed bugs
 * NotAvailableException was not correctly handled.
 * Fix dangling processes when closing when the command is not yet finished.
-* Many stability issued fixed.
+* Many stability issues fixed.
